@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "simulated-votes",
+  "seed": "HLC-94-demo-v1",
+  "defaultScore": 0,
+  "spread": 0.65,
+  "scores": {
+    "adolf hitler": -4.1,
+    "mahatma gandhi": 2.1,
+    "joseph stalin": -2.6,
+    "benito mussolini": -2.4,
+    "pol pot": -3.5,
+    "francisco franco": -1.6,
+    "nelson mandela": 2,
+    "martin luther king jr.": 2,
+    "albert einstein": 1.25,
+    "nikola tesla": 1.2,
+    "marie curie": 1.5,
+    "isaac newton": 1.1,
+    "charles darwin": 0.9,
+    "leonardo da vinci": 1.4,
+    "rosa parks": 1.5,
+    "alan turing": 1.2,
+    "donald trump": -0.15,
+    "barack obama": 0.35,
+    "vladimir putin": -1.2
+  },
+  "pairs": [
+    {
+      "ids": [
+        "adolf hitler",
+        "mahatma gandhi"
+      ],
+      "save": [
+        3,
+        97
+      ]
+    },
+    {
+      "ids": [
+        "albert einstein",
+        "nikola tesla"
+      ],
+      "save": [
+        52,
+        48
+      ]
+    }
+  ],
+  "notice": "Simulación editorial para pruebas de interfaz. No contiene votos, encuestas ni datos de usuarios. Sustituir por API de estadísticas reales cuando exista."
+}
